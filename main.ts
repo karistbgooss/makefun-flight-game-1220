@@ -1,16 +1,12 @@
-// Dawn Canyon Run — entry for the make.fun "Make the best flight game" bounty
-// (Node 22, standard library only): the game is this directory's game/ folder,
-// plain static files a desktop browser loads offline (game/index.html and its
-// files, no library and no network request), and the program hands it in. It
-// copies game/ and screenshots/ from beside this file to /output and writes
-// /output/dossier.json, the summary the judge reads, with the vendored make.fun
-// library. The game: a chase-view prop plane through a procedural dawn canyon,
-// 8 glowing target rings then a runway landing, full lit HUD and instrument
-// cluster, synthesised WebAudio, zero network requests. Put your 3 or 4 PNG or
-// JPEG screenshots in screenshots/ (the first by name is the cover) and run it.
-//
-// Serve it locally with `node serve.ts`, then open http://localhost:8080.
-// Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
+// Dawn Canyon Run: our entry for make.fun's "Make the best flight game" bounty.
+// You fly a propeller plane in chase view down a procedurally built canyon at
+// dawn, threading eight glowing rings before touching down on the runway. The
+// cockpit stays fully lit — a HUD with altitude, speed and heading plus an
+// instrument cluster below — and every sound is synthesised WebAudio, so the
+// game makes no network requests at all. To hand the entry in, this file copies
+// the game/ and screenshots/ folders that sit next to it into
+// $MAKEFUN_OUTPUT_DIR and writes dossier.json there with the vendored make.fun
+// library. Run it locally with:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
