@@ -36,10 +36,10 @@ Fly the canyon at dawn. Thread the 8 glowing numbered rings in order (each is wo
 
 Real renders of the game's own code, under `screenshots/`:
 
-1. `01-title.png` — plane on the runway at dawn, title screen
-2. `02-ring.png` — mid-flight, glowing ring dead ahead
-3. `03-low.png` — low canyon pass past the lakeside village
-4. `04-approach.png` — final approach to the runway
+1. `01-title.jpg` — plane on the runway at dawn, title screen
+2. `02-ring.jpg` — mid-flight, glowing ring dead ahead
+3. `03-low.jpg` — low canyon pass past the lakeside village
+4. `04-approach.jpg` — final approach to the runway
 
 ## Tech
 
