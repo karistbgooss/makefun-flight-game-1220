@@ -1,0 +1,67 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0b1020; height: 100%; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+}
+#wrap {
+  position: relative;
+  width: min(100vw, 177.78vh);
+  aspect-ratio: 16 / 9;
+}
+#game { display: block; width: 100%; height: 100%; }
+#overlay {
+  position: absolute; inset: 0;
+  display: none;
+  align-items: flex-start; justify-content: center;
+  pointer-events: none;
+}
+#overlay.on { display: flex; }
+.panel {
+  pointer-events: auto;
+  margin-top: 7%;
+  max-width: 560px;
+  padding: 26px 32px 22px;
+  text-align: center;
+  color: #fff;
+  background: rgba(10, 16, 34, 0.62);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 18px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+}
+.panel h1 {
+  margin: 0 0 4px;
+  font-size: 44px; letter-spacing: 2px;
+  background: linear-gradient(180deg, #fff3c4, #ffb347);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  text-shadow: 0 2px 18px rgba(255, 160, 60, 0.25);
+}
+.panel h2 { margin: 0 0 8px; font-size: 30px; letter-spacing: 1px; color: #ffe9a8; }
+.panel p { margin: 8px 0; font-size: 16px; line-height: 1.5; color: #eef2ff; }
+.panel .sub { color: #ffd76a; font-weight: 600; }
+.panel .keys {
+  margin: 12px auto 4px; text-align: left; display: inline-block;
+  font-size: 14px; line-height: 1.8; color: #dfe6ff;
+}
+.panel .keys b { color: #ffe9a8; }
+.panel button {
+  pointer-events: auto;
+  margin-top: 16px;
+  padding: 12px 34px;
+  font-size: 18px; font-weight: 700; letter-spacing: 1px;
+  color: #231303;
+  background: linear-gradient(180deg, #ffd76a, #ff9a3c);
+  border: none; border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(255, 150, 50, 0.45);
+}
+.panel button:hover { filter: brightness(1.08); }
+.panel .score-line { font-size: 18px; }
+.panel .score-line b { color: #ffd76a; }
+.panel .small { font-size: 13px; color: #b9c4e8; }
+/* compact title banner for ?shot= screenshots: keep the plane visible */
+body.shot .panel { margin-top: 2%; padding: 14px 26px 12px; }
+body.shot .panel h1 { font-size: 30px; }
+body.shot .panel .keys, body.shot .panel .small, body.shot .panel button { display: none; }
