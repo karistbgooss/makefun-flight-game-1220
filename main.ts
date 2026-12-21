@@ -1,12 +1,12 @@
-// Dawn Canyon Run: our entry for make.fun's "Make the best flight game" bounty.
-// You fly a propeller plane in chase view down a procedurally built canyon at
-// dawn, threading eight glowing rings before touching down on the runway. The
-// cockpit stays fully lit — a HUD with altitude, speed and heading plus an
-// instrument cluster below — and every sound is synthesised WebAudio, so the
-// game makes no network requests at all. To hand the entry in, this file copies
-// the game/ and screenshots/ folders that sit next to it into
-// $MAKEFUN_OUTPUT_DIR and writes dossier.json there with the vendored make.fun
-// library. Run it locally with:
+// Dawn Canyon Run — our entry for make.fun's "Make the best flight game".
+// A chase-view propeller flight down a canyon at first light: eight glowing
+// rings to thread, then a landing on the valley runway before the clock runs
+// out. The HUD never goes dark — altitude, speed and heading up top, three
+// lit dials along the bottom — and all the sound is synthesised WebAudio, so
+// the game never touches the network. What this file does is pack the entry:
+// it copies the game/ and screenshots/ folders beside it into
+// $MAKEFUN_OUTPUT_DIR and writes dossier.json there using the vendored
+// make.fun library. To try it locally:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
